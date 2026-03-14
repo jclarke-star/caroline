@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #1B3A4B;
+  --color-brand-accent: #C9A96E;
+  --color-brand-accent-light: #E8D5B5;
+  --color-brand-body: #4A4A4A;
+  --color-brand-light-bg: #F8F6F3;
+  --color-brand-dark: #1A1A1A;
+
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+/* Scroll-triggered animations */
+.animate-on-scroll {
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  transform: translateY(30px);
+}
+
+.animate-on-scroll.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-stagger {
+  opacity: 0;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  transform: translateY(20px);
+}
+
+.animate-stagger.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-stagger:nth-child(1) { transition-delay: 0s; }
+.animate-stagger:nth-child(2) { transition-delay: 0.1s; }
+.animate-stagger:nth-child(3) { transition-delay: 0.15s; }
+.animate-stagger:nth-child(4) { transition-delay: 0.2s; }
+.animate-stagger:nth-child(5) { transition-delay: 0.25s; }
+.animate-stagger:nth-child(6) { transition-delay: 0.3s; }
